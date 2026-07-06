@@ -1,0 +1,3 @@
+[submodule "openvpm"]
+	path = openvpm
+	url = https://github.com/evangauer/openvpm.git

@@ -1,0 +1,20 @@
+.DS_Store
+
+# Local secrets and runtime configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and build outputs
+node_modules/
+.next/
+dist/
+coverage/
+
+# Nested app outputs
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+openvpm/node_modules/
+openvpm/.next/
+openvpm/.env
